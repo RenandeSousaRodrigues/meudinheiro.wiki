@@ -16,6 +16,13 @@ No python existem alguns operadores, são eles:
 
 **Comparadores:**
 
-****
-****
-****
+1. **==**
+2. **>**
+3. **<**
+4. **<=**
+5. **>=**
+6. **!=**
+7. **AND**
+8. **OR**
+9. **NOT**
+10. **IN**
